@@ -1,0 +1,794 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For June ♡</title>
+
+<style>
+:root {
+  --rose: #b76c82;
+  --dark: #704654;
+  --cream: #fffaf8;
+  --pink: #f8e9ed;
+  --text: #49343c;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  color: var(--text);
+  line-height: 1.9;
+  background:
+    radial-gradient(ellipse at 10% 10%, #f3d5df, transparent 35%),
+    radial-gradient(ellipse at 90% 45%, #f1dce5, transparent 35%),
+    linear-gradient(150deg, #f9edf0, #fffaf8, #f3e3e9);
+  background-attachment: fixed;
+}
+
+.wrap {
+  width: min(900px, 92%);
+  margin: auto;
+}
+
+/* Opening experience */
+
+.opening {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background:
+    radial-gradient(circle at 20% 20%, #f5dce4, transparent 45%),
+    radial-gradient(circle at 80% 80%, #ead2dd, transparent 45%),
+    #f8edf0;
+  transition: opacity 1s, visibility 1s;
+}
+
+.opening.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.opening-card {
+  width: min(520px, 100%);
+  padding: 45px 28px;
+  text-align: center;
+  border: 1px solid #e8cfd8;
+  border-radius: 28px;
+  background: #fffaf8;
+  box-shadow: 0 24px 80px #704b5626;
+}
+
+.opening-sparkle {
+  color: var(--rose);
+  font-size: 25px;
+  letter-spacing: 10px;
+}
+
+.opening-kicker {
+  font: 11px Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+.opening-card h2 {
+  font-size: clamp(45px, 9vw, 65px);
+  font-weight: normal;
+  color: var(--dark);
+  margin: 15px 0;
+}
+
+.opening-card p {
+  color: #806873;
+  font-style: italic;
+}
+
+#openLetter {
+  margin-top: 20px;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #a96b7d, #684653);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 8px 22px #704b5630;
+}
+
+.opening-foot {
+  margin-top: 20px;
+  color: #a58d94;
+  font: 12px Arial, sans-serif;
+}
+
+/* Header */
+
+header {
+  text-align: center;
+  padding: 65px 0 25px;
+}
+
+.eyebrow {
+  font: 11px Arial, sans-serif;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+h1 {
+  font-size: clamp(55px, 9vw, 85px);
+  font-weight: normal;
+  color: var(--dark);
+  margin: 15px 0;
+  letter-spacing: -3px;
+}
+
+.title-heart {
+  color: var(--rose);
+  letter-spacing: 10px;
+}
+
+/* Photo */
+
+.photo-card {
+  max-width: 620px;
+  margin: 30px auto 65px;
+  padding: 14px;
+  background: white;
+  border: 1px solid #ead2da;
+  border-radius: 25px;
+  box-shadow: 0 22px 65px #80505f1b;
+}
+
+.photo-frame {
+  height: clamp(280px, 60vw, 480px);
+  border-radius: 17px;
+  background: linear-gradient(135deg, #f4dce3, #fff8f5, #eed7df);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+.placeholder {
+  text-align: center;
+  color: #946f79;
+}
+
+.placeholder span {
+  display: block;
+  font-size: 45px;
+}
+
+.upload {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 11px 22px;
+  background: var(--dark);
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  font: 13px Arial, sans-serif;
+}
+
+input[type=file] {
+  display: none;
+}
+
+/* Letter sections */
+
+section {
+  padding-bottom: 45px;
+}
+
+.paper {
+  background: rgba(255,250,248,.94);
+  border: 1px solid #ecd9dd;
+  border-radius: 22px;
+  padding: clamp(25px, 5vw, 55px);
+  box-shadow: 0 18px 48px #68404a10;
+  position: relative;
+}
+
+.paper:after {
+  content: "✧";
+  position: absolute;
+  top: 15px;
+  right: 24px;
+  color: #d6a7b2;
+}
+
+h2 {
+  font-size: clamp(27px, 4vw, 36px);
+  font-weight: normal;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+p { margin-bottom: 20px; }
+
+.poem {
+  white-space: pre-line;
+  font-size: 17px;
+  line-height: 2.1;
+  color: #59464d;
+}
+
+.poem p { margin-bottom: 28px; }
+
+.divider {
+  text-align: center;
+  color: #c18a95;
+  letter-spacing: 10px;
+  margin: 35px 0;
+}
+
+.quote {
+  text-align: center;
+  font-style: italic;
+  font-size: 21px;
+  color: #8b5967;
+  padding: 15px;
+}
+
+/* Timeline */
+
+.timeline {
+  display: grid;
+  gap: 25px;
+}
+
+.moment {
+  border-left: 2px solid #d9aab2;
+  padding-left: 20px;
+}
+
+.moment strong {
+  display: block;
+  color: #8b5967;
+  margin-bottom: 8px;
+}
+
+/* Counter */
+
+.counter {
+  margin: 10px auto 65px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 0%, #9a6878, transparent 60%),
+    linear-gradient(145deg, #684653, #503744);
+  color: white;
+  border-radius: 27px;
+  padding: 45px 22px;
+  box-shadow: 0 20px 55px #704b5638;
+}
+
+.counter h2 { color: white; }
+
+.counter p { color: #f4dfe3; }
+
+#countButton {
+  border: 1px solid #f1d8dd;
+  background: white;
+  color: #704b56;
+  border-radius: 30px;
+  padding: 14px 25px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#countResult {
+  margin-top: 25px;
+  font-size: clamp(18px, 3vw, 25px);
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding-bottom: 45px;
+  color: #806d73;
+  font-style: italic;
+}
+
+/* Floating hearts */
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #bd8192;
+  opacity: 0;
+  pointer-events: none;
+  animation: floatHeart 9s linear forwards;
+  z-index: 0;
+}
+
+@keyframes floatHeart {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% { opacity: .45; }
+  85% { opacity: .35; }
+  100% {
+    transform: translateY(-110vh) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+@media(max-width:560px) {
+  .paper { border-radius: 17px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SPECIAL OPENING SCREEN -->
+
+<div class="opening" id="opening">
+  <div class="opening-card">
+    <div class="opening-sparkle">✧ ♡ ✧</div>
+    <p class="opening-kicker">A little something, just for you</p>
+
+    <h2>Hey, June.</h2>
+
+    <p>
+      There are a few words I've kept
+      in my heart for a long time.
+    </p>
+
+    <button id="openLetter">
+      Open your letter ♡
+    </button>
+
+    <div class="opening-foot">
+      Take your time. There's no rush.
+    </div>
+  </div>
+</div>
+
+<main class="wrap" id="letterContent">
+
+<header>
+  <div class="eyebrow">A letter I kept inside for a long time</div>
+  <h1>For June</h1>
+  <div class="title-heart">♡ ✧ ♡</div>
+</header>
+
+<!-- PHOTO -->
+
+<div class="photo-card">
+  <div class="photo-frame">
+
+    <img id="herPhoto" alt="A photo chosen for this page">
+
+    <div class="placeholder" id="photoPlaceholder">
+      <span>♡</span>
+      A space for your favourite picture
+      <br>
+      <label class="upload" for="photoInput">
+        Choose a photo
+      </label>
+    </div>
+
+    <input id="photoInput" type="file" accept="image/*">
+
+  </div>
+</div>
+
+<!-- INTRODUCTION -->
+
+<section>
+<article class="paper">
+
+<h2>Before you read anything else…</h2>
+
+<p>
+Jahnavi Sandrapalli — I call you June.
+I don't know if this will look ordinary,
+dramatic, or even a little silly.
+Maybe it is. But these are feelings I have
+carried quietly, and I wanted to put them
+into words once, honestly.
+</p>
+
+<p>
+I've liked you for three years. It began
+before you knew me, and before I knew
+your sister. When I finally met you,
+I told you that I had liked you even
+before that. I meant it then, and I mean
+it now. I don't expect these words to
+change anything. I just don't want to
+pretend they were never there.
+</p>
+
+<p>
+I remember seeing a reel and wondering
+if you were committed. I asked your
+sister, and she told me you were single.
+I didn't take that as a promise or an
+invitation; it simply left me with the
+same quiet hope I had been carrying.
+</p>
+
+<div class="divider">♡ ♡ ♡</div>
+
+<h2>What I noticed in you</h2>
+
+<p>
+Your beauty was the first thing I noticed.
+But it wasn't the only thing that stayed
+with me. Your kindness, the way you care,
+the loyalty I sensed in you, and all those
+small, simple things slowly became more
+important than the first impression.
+</p>
+
+<p>
+In my head, you seemed like a whole
+package of the qualities I had hoped to
+find in a life partner. I know that is a
+big thing to say about someone,
+especially when I haven't shared a life
+with them. It is only an honest
+description of what I felt — not an
+expectation you have to carry.
+</p>
+
+<p>
+Sometimes I compared my life with the
+life I imagined you deserved. I worried
+about religion, money, and whether I
+could give you the comfort and security
+you might want. I felt I had no comparison,
+and wondered if I would be a good fit.
+Those were my insecurities to work through,
+not something you ever asked me to solve.
+</p>
+
+</article>
+</section>
+
+<!-- POEM -->
+
+<section>
+<article class="paper">
+
+<h2>Three years, in little moments</h2>
+
+<div class="poem">
+
+<p>
+I was happy seeing you happy,
+even from a distance, in your own little world.
+
+Sometimes the same outfit from a YouTube video
+would stay in my mind longer than it should.
+
+A tiny detail to anyone else,
+but somehow a whole memory to me.
+</p>
+
+<p>
+I started liking the quiet before sleep,
+because that was when my thoughts found you.
+
+One conversation became a hundred conversations
+that never happened out loud.
+
+In my dreams, every day felt like a date,
+and every ordinary night had somewhere to go.
+</p>
+
+<p>
+I had so much affection with nowhere to put it,
+so I kept it in these imagined conversations.
+
+I never wanted to turn that feeling
+into a reason to cross your boundaries.
+
+It was mine to hold,
+and mine to understand.
+</p>
+
+<p>
+There were days I thought I should sleep a little longer,
+just to stay a little longer in that gentle world
+where I could tell you everything
+without making your real world complicated.
+</p>
+
+</div>
+
+<div class="quote">
+"I had so much to say, and still chose silence —
+because your peace mattered too."
+</div>
+
+</article>
+</section>
+
+<!-- MADHAPUR MEMORY -->
+
+<section>
+<article class="paper">
+
+<h2>A memory I still remember clearly</h2>
+
+<p>
+There is one moment I remember from
+Madhapur Metro. Someone made a comment
+about your yellow T-shirt. I got upset
+hearing it, and I reacted because I
+couldn't bear it in that moment.
+It was Tuesday morning, 9 am,
+June 10th 2025.
+</p>
+
+<div class="quote">
+"nenu tattuko leka poina"
+</div>
+
+<p>
+Maybe it sounds like I overreacted.
+Looking back, I know that caring about
+someone also means choosing calm and
+respect. I am not telling you this to
+prove anything or to make you feel you
+owe me something. It is simply one of
+the moments that stayed in my memory.
+</p>
+
+</article>
+</section>
+
+<!-- TIMELINE -->
+
+<section>
+<article class="paper">
+
+<h2>Some dates I remember</h2>
+
+<div class="timeline">
+
+<div class="moment">
+<strong>Saturday, 20 April 2024 · 4:00 pm</strong>
+
+<p>
+I was at home, scrolling Instagram,
+when I came across your account.
+I showed it to my mum; she thought
+it might be an AI account. I liked
+a few photos. Later, when the account
+went private, I stopped looking.
+A couple of months after that,
+I came across you again in your
+sister's Instagram highlights.
+</p>
+</div>
+
+<div class="moment">
+<strong>Tuesday, 10 June 2025 · 9:00 am</strong>
+
+<p>
+The Madhapur Metro memory —
+the yellow T-shirt, the comment,
+and the words I couldn't keep inside.
+</p>
+</div>
+
+<div class="moment">
+<strong>Saturday, 26 July 2025</strong>
+
+<p>
+The day this letter is written in its
+own little timeline. I know we may not
+become anything from this day. Still,
+I hope that one day I might meet you,
+speak honestly, and tell you these
+things in person — if that is something
+you would be comfortable with.
+</p>
+</div>
+
+</div>
+</article>
+</section>
+
+<!-- ENDING POEM -->
+
+<section>
+<article class="paper">
+
+<h2>And if life takes us different ways…</h2>
+
+<div class="poem">
+
+<p>
+I don't know what tomorrow has written,
+or whether our paths will ever meet again.
+
+I only know that for a long time
+your name had a quiet place in my days.
+</p>
+
+<p>
+For a year and a half, until July 2025,
+I didn't find myself falling for anyone else.
+
+I noticed people, I met people,
+but my heart kept returning to the same thought.
+
+Maybe that sounds strange.
+It is simply how it happened for me.
+</p>
+
+<p>
+From 26 July, I'll try to be normal,
+to behave as I should,
+and to let you live your life freely.
+
+If you don't feel the same, I will respect that.
+No explanation, no guilt, no pressure.
+</p>
+
+<p>
+And if one day we meet
+and there is a moment to speak,
+I hope I can tell you with a steady voice
+what I could only write here.
+</p>
+
+<p>
+Until then, be happy, June.
+
+That is not a line asking for anything.
+It is a wish, from someone
+who quietly cared for you.
+</p>
+
+</div>
+
+<div class="divider">♡</div>
+
+<div class="quote">
+With a heart that wanted to be honest,<br>
+— someone who has liked you for a long time
+</div>
+
+</article>
+</section>
+
+<!-- LIVE COUNTER -->
+
+<div class="counter">
+
+<div class="eyebrow" style="color:#f1cbd2">
+One date I never forgot
+</div>
+
+<h2>Since the first time I saw you</h2>
+
+<p>
+Saturday, 20 April 2024 · 4:00 pm
+</p>
+
+<button id="countButton">
+Count the time ♡
+</button>
+
+<div id="countResult"></div>
+
+</div>
+
+</main>
+
+<footer class="wrap">
+This page is a letter, not a request.
+Your feelings and your choices are always your own.
+</footer>
+
+<script>
+
+// Opening animation
+
+const opening = document.getElementById("opening");
+
+document.getElementById("openLetter").addEventListener("click", () => {
+  opening.classList.add("hidden");
+  document.body.style.overflow = "";
+
+  setTimeout(() => {
+    document.getElementById("letterContent")
+      .scrollIntoView({ behavior: "smooth" });
+  }, 200);
+});
+
+document.body.style.overflow = "hidden";
+
+// Photo selection
+
+const photoInput = document.getElementById("photoInput");
+const photo = document.getElementById("herPhoto");
+const placeholder = document.getElementById("photoPlaceholder");
+
+let currentPhotoUrl = null;
+
+photoInput.addEventListener("change", (event) => {
+  const file = event.target.files[0];
+
+  if (!file) return;
+
+  if (currentPhotoUrl) {
+    URL.revokeObjectURL(currentPhotoUrl);
+  }
+
+  currentPhotoUrl = URL.createObjectURL(file);
+
+  photo.src = currentPhotoUrl;
+  photo.style.display = "block";
+  placeholder.style.display = "none";
+});
+
+// Live time counter
+
+document.getElementById("countButton").addEventListener("click", () => {
+
+  const start = new Date(2024, 3, 20, 16, 0, 0);
+  const now = new Date();
+
+  let diff = Math.max(0, now - start);
+
+  const totalSeconds = Math.floor(diff / 1000);
+
+  const days = Math.floor(totalSeconds / 86400);
+  const hours = Math.floor((totalSeconds % 86400) / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  const seconds = totalSeconds % 60;
+
+  document.getElementById("countResult").textContent =
+    `${days.toLocaleString()} days · ${hours} hours · ${minutes} minutes · ${seconds} seconds`;
+
+});
+
+// Floating hearts
+
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+  heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 18) + "px";
+  heart.style.animationDuration = (7 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 12000);
+}
+
+setInterval(createHeart, 1800);
+
+</script>
+
+</body>
+</html>
